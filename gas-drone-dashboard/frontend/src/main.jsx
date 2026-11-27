@@ -563,7 +563,7 @@ function App() {
               </div>
 
               <div className="rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm leading-6 text-slate-600">
-                The panel currently uses rule-based sample inference from MQ sensor dominance. The API response shape is stable for replacing this with a trained ML model later.
+                <p>The panel uses the trained BiLSTM model with saved feature and target scalers for gas prediction.</p>
               </div>
             </div>
           </Panel>

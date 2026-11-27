@@ -1,2 +1,6 @@
 Flask==3.0.3
 Flask-Cors==4.0.1
+tensorflow
+numpy
+scikit-learn
+joblib
